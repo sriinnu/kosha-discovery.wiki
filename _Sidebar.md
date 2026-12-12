@@ -3,6 +3,7 @@
 **Guides**
 
 - [Release Runbook](Release-Runbook)
+- [Release Tags](Release-Tags)
 - [Troubleshooting](Troubleshooting)
 
 **Reference**

@@ -6,6 +6,7 @@ Install, quick start and the provider table are in the [README](https://github.c
 ## Guides
 
 - [Release Runbook](Release-Runbook)
+- [Release Tags](Release-Tags)
 - [Troubleshooting](Troubleshooting)
 
 ## Reference
