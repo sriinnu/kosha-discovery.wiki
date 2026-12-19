@@ -1,13 +1,13 @@
 # Release tags
 
-[Kosha v1.18.3](https://github.com/sriinnu/kosha-discovery/releases/tag/v1.18.3) was published on December 15, 2026. Its [source commit](https://github.com/sriinnu/kosha-discovery/commit/d78ce8ddad78bb9c43eb8be1a749560fc089a08f) and [npm package](https://www.npmjs.com/package/@sriinnu/kosha-discovery/v/1.18.3) identify the same release. The MCP server now finishes writing pending responses when the client closes its input. See the [Changelog](Changelog) for details.
+[Kosha v1.19.0](https://github.com/sriinnu/kosha-discovery/releases/tag/v1.19.0) was published on December 18, 2026. Its [source commit](https://github.com/sriinnu/kosha-discovery/commit/d1aa12f70da2624dcde6c338d9bc988cc2c44848) and [npm package](https://www.npmjs.com/package/@sriinnu/kosha-discovery/v/1.19.0) identify the same release. This release adds OpenCode Zen and Go discovery. Kosha now uses the context thresholds and cache prices published by models.dev. See the [Changelog](Changelog) for details.
 
 ## Pin a workflow
 
 Use the versioned tag to stay on this release. For an immutable source reference, use the full commit SHA.
 
 ```yaml
-- uses: sriinnu/kosha-discovery@v1.18.3
+- uses: sriinnu/kosha-discovery@v1.19.0
 ```
 
 The [v1 tag](https://github.com/sriinnu/kosha-discovery/tree/v1) moves with stable 1.x releases. Check the [latest release](https://github.com/sriinnu/kosha-discovery/releases/latest) before choosing a new version.
@@ -15,7 +15,7 @@ The [v1 tag](https://github.com/sriinnu/kosha-discovery/tree/v1) moves with stab
 ## Install the same CLI
 
 ```sh
-npm install --global @sriinnu/kosha-discovery@1.18.3
+npm install --global @sriinnu/kosha-discovery@1.19.0
 kosha --version
 ```
 
